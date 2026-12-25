@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Laila &amp; Rodrigo — Feliz Natal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Coração que acompanha o mouse (apenas no PC) -->
+  <div class="cursor-heart" id="cursorHeart" aria-hidden="true">♥</div>
+
+  <!-- Tela de abertura: Caixa de presente de Natal -->
+  <div class="gift-splash" id="giftSplash">
+    <div class="splash-glow" aria-hidden="true"></div>
+
+    <button class="gift-btn" id="openGiftBtn" aria-label="Abrir presente de Natal">
+      <div class="gift-box">
+        <div class="gift-lid">
+          <div class="gift-bow">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="ribbon-h"></div>
+        </div>
+        <div class="gift-body">
+          <div class="ribbon-v"></div>
+          <div class="ribbon-cross"></div>
+          <div class="gift-tag">Feliz Natal</div>
+          <p class="splash-hint-mobile">Toque para abrir ✨</p>
+        </div>
+      </div>
+    </button>
+
+    <p class="splash-hint">Toque no presente para abrir ✨</p>
+  </div>
+
+  <!-- Fundo de corações flutuantes -->
+  <div class="hearts-bg" id="heartsBg" aria-hidden="true"></div>
+
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#inicio" class="brand"><span>♥</span> Laila &amp; Rodrigo</a>
+
+      <!-- Navegação direta no PC -->
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#galeria">Momentos</a>
+        <a href="#historia">Nossa História</a>
+        <a href="#carta">Carta</a>
+      </nav>
+
+      <!-- Botão do menu (só no celular) -->
+      <button class="icon-btn mobile-only" id="menuBtn" aria-label="Abrir menu">
+        <span class="hamburger"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="app" id="app">
+    <!-- SEÇÃO 1: INÍCIO -->
+    <section class="section hero reveal" id="inicio">
+      <span class="hero-pill">✨ Nosso primeiro Natal · 4 meses</span>
+      <h1 class="couple">Laila <em>&amp;</em> Rodrigo</h1>
+      <p class="since">4 meses transformando dias comuns em memórias inesquecíveis</p>
+
+      <div class="counter" id="counter">
+        <div class="unit"><strong id="days">0</strong><span>dias</span></div>
+        <div class="unit"><strong id="hours">00</strong><span>horas</span></div>
+        <div class="unit"><strong id="mins">00</strong><span>min</span></div>
+        <div class="unit"><strong id="secs">00</strong><span>seg</span></div>
+      </div>
+
+      <a href="#galeria" class="hero-cta">Explorar nossos 21 momentos ↓</a>
+    </section>
+
+    <!-- SEÇÃO 2: GALERIA DIVIDIDA EM CAPÍTULOS (6 + 6 + 6 + 3) -->
+    <section class="section reveal" id="galeria">
+      <div class="section-header centered">
+        <span class="section-eyebrow">Álbum completo</span>
+        <h2 class="section-title">Nossos momentos</h2>
+        <p class="section-sub">Toque em qualquer foto para abrir em tela cheia com uma mensagem especial.</p>
+      </div>
+
+      <!-- Os capítulos são preenchidos pelo script.js -->
+      <div class="chapters" id="chapters"></div>
+    </section>
+
+    <!-- SEÇÃO 3: NOSSA HISTÓRIA -->
+    <section class="section reveal" id="historia">
+      <div class="section-header centered">
+        <span class="section-eyebrow">Linha do tempo</span>
+        <h2 class="section-title">Nossa história</h2>
+        <p class="section-sub">Quatro meses juntos e uma coleção de motivos para sorrir.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <div class="tl-dot">♥</div>
+          <span class="tl-date">Mês 01 · Agosto de 2026</span>
+          <h3>Quando tudo começou</h3>
+          <p>
+            No meio da correria de qualquer dia comum, a gente se encontrou e, sem fazer esforço,
+            a conversa virou riso fácil e a vontade de ficar virou certeza.
+          </p>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot">✦</div>
+          <span class="tl-date">Mês 02 · Outubro de 2026</span>
+          <h3>Onde o abraço virou casa</h3>
+          <p>
+            Entre piadas internas, olhares que dizem tudo e planos simples, você deixou de ser
+            só alguém especial para virar o meu lugar favorito no mundo.
+          </p>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot">🎄</div>
+          <span class="tl-date">Mês 04 · Dezembro de 2026</span>
+          <h3>Nosso primeiro Natal juntos</h3>
+          <p>
+            Quatro meses de parceria, carinho e memórias que eu guardo com cuidado. Que esse seja
+            apenas o primeiro de muitos Natais comemorando nós dois.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: CARTA -->
+    <section class="section reveal" id="carta">
+      <div class="letter">
+        <span class="section-eyebrow">Para você 💌</span>
+        <h2>Obrigado por esses 4 meses</h2>
+        <p>
+          Cada foto desse álbum guarda um pedacinho da leveza que você traz para os meus dias.
+          Em tão pouco tempo, a gente já construiu lembranças que parecem de uma vida inteira.
+          Feliz Natal, meu amor — que a nossa história continue crescendo com esse mesmo brilho.
+        </p>
+        <p class="letter-sign">Com todo carinho, Laila &amp; Rodrigo ♥</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Menu hambúrguer (Drawer só no celular) -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer" aria-label="Menu">
+    <div class="drawer-head">
+      <div class="drawer-title">Menu</div>
+      <button class="icon-btn" id="closeDrawerBtn" aria-label="Fechar menu">✕</button>
+    </div>
+
+    <nav class="drawer-nav">
+      <a href="#inicio" class="drawer-link"><span>01</span> Início &amp; contador</a>
+      <a href="#galeria" class="drawer-link"><span>02</span> Nossos momentos (21)</a>
+      <a href="#historia" class="drawer-link"><span>03</span> Nossa história</a>
+      <a href="#carta" class="drawer-link"><span>04</span> Carta de Natal</a>
+    </nav>
+
+    <div class="drawer-sep"></div>
+
+    <button class="drawer-action" id="replayGiftBtn">🎁 Ver presente novamente</button>
+    <button class="drawer-action" id="toggleMusicBtn">🎵 Música: desligada</button>
+  </aside>
+
+  <!-- Lightbox quase em tela cheia -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lb-top">
+      <span id="lbCounter">1 / 21</span>
+      <button class="icon-btn" id="closeLbBtn" aria-label="Fechar">✕</button>
+    </div>
+
+    <div class="lb-stage" id="lbStage">
+      <img id="lbImg" src="" alt="" />
+      <div class="lb-hearts" id="lbHearts"></div>
+      <div class="lb-quote">
+        <p id="lbQuote"></p>
+      </div>
+    </div>
+
+    <div class="lb-nav">
+      <button id="prevBtn">← Anterior</button>
+      <button id="nextBtn">Próxima →</button>
+    </div>
+  </div>
+
+  <!-- Áudio opcional: coloque musica.mp3 na mesma pasta -->
+  <audio id="bgAudio" loop preload="none">
+    <source src="musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
